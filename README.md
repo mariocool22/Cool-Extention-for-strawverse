@@ -1,8 +1,22 @@
-# StrawVerse Extensions (@cyber-winner)
+# Cool Extensions for StrawVerse
 
 Custom scraper extensions for [StrawVerse](https://github.com/TheYogMehta/StrawVerse).
 
 Includes scrapers for Asian dramas, movies, multi-language dubbed anime, ecchi, and hentai manga/anime. Built with direct HLS (`.m3u8`) and MP4 streams, automatic headers for CDN bypass, and strict search filtering.
+
+## Repository Layout
+
+Each extension's JavaScript file and matching icon are kept in the repository root because the marketplace manifest refers to them by name.
+
+```text
+.
+├── marketplace.json
+├── <extension>.js
+├── <extension>.ico
+├── README.md
+├── DISCLAIMER.md
+└── LICENSE
+```
 
 ---
 
@@ -13,7 +27,7 @@ Includes scrapers for Asian dramas, movies, multi-language dubbed anime, ecchi, 
 3. Click **+ Add Repo**.
 4. Paste the repository URL:
    ```text
-   https://github.com/cyber-winner/strawverse-extentions
+   https://github.com/mariocool22/Cool-Extention-for-strawverse
    ```
 5. Click **Install** on any extension you want.
 
@@ -21,45 +35,43 @@ Includes scrapers for Asian dramas, movies, multi-language dubbed anime, ecchi, 
 
 ## Extensions
 
-### Movies & TV Shows (`extensions/movies-tvshows/`)
+The versions and enabled/disabled states below are taken from `marketplace.json`.
+
+### Movies & TV Shows
 
 | Extension | Version | Status | Description |
 |:---|:---:|:---:|:---|
-| **Bingr** | `v1.0.0` | `Active` | Multi-mirror movies, TV shows, and series streaming across Bingr domains (`bingr.one`, `bingr.st`, etc.) with Orion HLS and Vidly direct stream playback. |
-| **Cinejoy** | `v1.0.8` | `Active` | Movies and TV shows streaming with multiple video servers, subtitle tracks, and search. |
-| **DramaCool** | `v1.0.5` | `Active` | Asian dramas, Kdramas, and movies from dramacool9. Plays Vidbasic and Vidmoly HLS streams. Includes strict title search. |
-| **HDHub4u** | `v1.0.3` | `Active` | Bollywood, Hollywood, South Indian movies, and web series in Hindi Dubbed and Dual Audio from hdhub4u. Supports PlayDrive, Play4U, and HDStream4u multi-quality HLS streams with multi-language audio tracks and subtitles. |
-| **Kaidrama** | `v1.0.2` | `Active` | Korean, Chinese, Japanese, and Thai dramas and movies from kaidrama.com. Plays Vidmoly HLS (`.m3u8`) with MixDrop MP4 fallback. Strict search matching and English subtitles. |
+| **Bingr** | `1.0.4` | Active | Multi-mirror movie and TV streaming across Bingr domains with high-speed HLS playback. |
+| **Cinejoy** | `1.0.12` | Active | Movies and TV shows with multiple servers and subtitles. |
+| **DramaCool** | `1.0.9` | Active | Asian dramas, K-dramas, and movies with Vidmoly and Vidbasic playback. |
+| **HDHub4u** | `1.0.12` | Active | Bollywood, Hollywood, and web series in Hindi dubbed and dual audio. |
+| **Kaidrama** | `1.0.6` | Active | Korean, Chinese, and Asian dramas and movies with English subtitles. |
 
----
-
-### Anime Streams (`extensions/Anime/`)
+### Anime Streams
 
 | Extension | Version | Status | Description |
 |:---|:---:|:---:|:---|
-| **Re:ANIME** | `v1.0.1` | `Active` | High-definition anime streaming with subbed/dubbed multi-server playback from Re:ANIME (`reanime.cz`). |
-| **AnimeSalt** | `v1.0.2` | `Active` | Anime with audio dubbed in Hindi, Tamil, Telugu, Malayalam, English, and Japanese. |
-| **1HAnime** | `v1.0.7` | `Active` | Hentai anime video streaming with multi-server and tag search. |
-| **HentaiTV** | `v1.0.7` | `Active` | Hentai anime video streaming with subtitle tracks. |
-| **HanimeTV** | `v1.0.4` | `Disabled` | Legacy hentai video scraper (disabled in marketplace). |
+| **1HAnime** | `1.0.13` | Active | Hentai anime video streaming with multi-server playback and tag search. |
+| **AnimeSalt** | `1.0.10` | Active | Multi-server Hindi, Tamil, Telugu, English, and Japanese dubbed/subbed anime. |
+| **HanimeTV** | `1.0.8` | Disabled | Legacy hentai video scraper. |
+| **HentaiTV** | `1.0.13` | Active | Hentai anime video streaming with subtitles and search. |
+| **Re:ANIME** | `1.0.6` | Active | High-definition anime streaming with subbed and dubbed multi-server playback. |
 
----
-
-### Manga & Doujinshi Readers (`extensions/Manga/`)
+### Manga & Doujinshi Readers
 
 | Extension | Version | Status | Description |
 |:---|:---:|:---:|:---|
-| **AsmHentai** | `v1.0.3` | `Active` | Hentai manga and doujinshi reader. |
-| **Hentai2Read** | `v1.0.4` | `Active` | Serialized hentai manga and comic reader. |
-| **HentaiEra** | `v1.0.3` | `Active` | Hentai manga reader with thumbnail previews. |
-| **HentaiForce** | `v1.0.4` | `Active` | Hentai manga and doujinshi reader. |
-| **HentaiFox** | `v1.0.3` | `Active` | Hentai manga and doujinshi reader with tag search. |
-| **HentaiRox** | `v1.0.3` | `Active` | Hentai manga and doujinshi reader. |
-| **Hitomi** | `v1.0.3` | `Active` | Hentai manga and doujinshi reader with tag search. |
-| **ImHentai** | `v1.0.3` | `Active` | Hentai manga and doujinshi reader with gallery search. |
-| **NHentai.net** | `v1.0.3` | `Active` | Hentai manga and doujinshi reader with tag filtering. |
-| **NHentai.xxx** | `v1.0.3` | `Active` | Hentai manga and doujinshi reader mirror. |
-| **SimplyHentai** | `v1.0.3` | `Active` | Hentai doujinshi and manga reader. |
+| **AsmHentai** | `1.0.3` | Active | Hentai manga and doujinshi reader. |
+| **Hentai2Read** | `1.0.4` | Active | Serialized hentai manga and comic reader. |
+| **HentaiEra** | `1.0.3` | Active | Hentai manga reader with thumbnail previews. |
+| **HentaiForce** | `1.0.4` | Active | Hentai manga and doujinshi reader. |
+| **HentaiFox** | `1.0.3` | Active | Hentai manga and doujinshi reader with tag search. |
+| **HentaiRox** | `1.0.3` | Active | Hentai manga and doujinshi reader. |
+| **Hitomi** | `1.0.4` | Active | Hentai manga and doujinshi reader with tag search. |
+| **ImHentai** | `1.0.3` | Active | Hentai manga and doujinshi reader with gallery search. |
+| **NHentai.net** | `1.0.3` | Active | Hentai manga and doujinshi reader with tag filtering. |
+| **NHentai.xxx** | `1.0.3` | Active | Hentai manga and doujinshi reader mirror. |
+| **SimplyHentai** | `1.0.3` | Active | Hentai doujinshi and manga reader. |
 
 ---
 
